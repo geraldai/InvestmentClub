@@ -1,7 +1,7 @@
 # SDSU Investment Club Trading Competition 
  # Account and Position Leaderboards
 
-**Updated on**: 2026-12-05 09:00:20
+**Updated on**: 2026-12-05 15:30:20
 
 <table><tr><td valign="top">
 
